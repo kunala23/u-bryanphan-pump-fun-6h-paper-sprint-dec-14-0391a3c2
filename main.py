@@ -36,7 +36,7 @@ MIN_RECENT_BUY_SHARE = 0.40
 MIN_RECENT_BUY_LAMPORTS = 0
 
 # --- sizing / exits ------------------------------------------------------
-TARGET_STAKE = LAMPORTS // 100  # filler stake: exactly the 0.01 bar     # 0.15 SOL paper, cap usually binds
+TARGET_STAKE = LAMPORTS // 100  # filler stake: exactly the 0.01 SOL paper bar
 MIN_STAKE = LAMPORTS // 50              # 0.02 SOL; also clears 0.01 bar
 TAKE_PROFIT = 9.0                       # no fixed cap: winners must run
 TRAIL_ARM = 0.15                        # trailing starts after +15%
